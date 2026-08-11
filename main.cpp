@@ -145,7 +145,7 @@ int main()
         cout << "3. Search Student\n";
         cout << "4. Update Student\n";
         cout << "5. Delete Student\n";
-        cout << "6. Exit\n";
+        cout << "6. Exit The System\n";
 
         cout << "Enter choice: ";
         cin >> choice;
